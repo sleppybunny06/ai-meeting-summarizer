@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Meeting Summarizer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11.7.0/styles/github.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/highlight.js@11.7.0/lib/highlight.min.js"></script>
+    <!-- PDF.js for PDF processing -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
+    <!-- Mammoth.js for Word document processing -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.4.21/mammoth.browser.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div class="title">
+                    <h1><i class="fas fa-comments"></i> AI Meeting Summarizer</h1>
+                    <p>Transform your meeting transcripts into structured, professional summaries</p>
+                </div>
+                <div class="settings">
+                    <div id="theme-toggle" class="theme-toggle" title="Toggle Light/Dark Mode">
+                        <i class="fas fa-sun"></i>
+                        <i class="fas fa-moon"></i>
+                        <div class="toggle-thumb"></div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <h2>Meeting Transcript</h2>
+                <div class="input-options">
+                    <button id="voice-input-btn" class="option-btn" title="Record Voice Input">
+                        <i class="fas fa-microphone"></i> Voice Input
+                    </button>
+                    <button id="file-upload-btn" class="option-btn" title="Upload File">
+                        <i class="fas fa-file-upload"></i> Upload File
+                    </button>
+                    <label for="file-input" class="sr-only">Upload meeting transcript file</label>
+                    <input type="file" id="file-input" accept=".txt,.pdf,.docx,.doc" aria-label="Upload meeting transcript file">
+                </div>
+                <textarea id="transcript" placeholder="Paste your meeting transcript here, record voice input, or upload a file..."></textarea>
+                <div class="recording-indicator" id="recording-indicator" role="status" aria-live="polite">
+                    <div class="recording-pulse"></div>
+                    <span id="recording-status-text">Recording... Click to stop</span>
+                    <span class="recording-timer" id="recording-timer">00:00</span>
+                    <div class="waveform-wrapper">
+                        <canvas id="waveform-canvas" width="400" height="40" aria-label="Waveform visualization"></canvas>
+                    </div>
+                </div>
+                <button id="summarize-btn" class="primary-btn">
+                    <i class="fas fa-magic"></i> Generate Summary
+                </button>
+                <div class="loader" id="loader">
+                    <div class="spinner"></div>
+                    <p>Analyzing transcript with AI...</p>
+                </div>
+            </div>
+
+            <div class="output-section" id="output-section">
+                <h2>Meeting Summary</h2>
+                <div class="summary-container">
+                    <div id="summary-output" class="markdown-output"></div>
+                </div>
+                <button id="copy-btn" class="secondary-btn">
+                    <i class="fas fa-copy"></i> Copy Summary
+                </button>
+            </div>
+        </main>
+
+
+
+        <footer>
+            <p>AI Meeting Summarizer &copy; 2025 | All Rights Reserved</p>
+        </footer>
+    </div>
+
+    <script>
+        // Ensure Highlight.js initializes after summary is injected
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.hljs) {
+                document.addEventListener('htmx:afterSettle', () => hljs.highlightAll());
+            }
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

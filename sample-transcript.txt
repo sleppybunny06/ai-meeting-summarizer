@@ -1,0 +1,93 @@
+Meeting Transcript: Product Launch Planning
+Date: August 15, 2024
+Participants: Sarah (Product Manager), Mike (Marketing), David (Engineering), Lisa (Design), Alex (Sales)
+
+Sarah: Good morning everyone! Thanks for joining our product launch planning meeting. Today we need to finalize our timeline, discuss marketing strategy, and assign some key tasks.
+
+Mike: Morning all. I've prepared some marketing ideas for the launch.
+
+Sarah: Great, let's start with a quick update from engineering. David, how's the development going?
+
+David: We're on track with the core features. The team has completed about 85% of the planned functionality. We're confident we can finish everything by September 10th, which gives us a few days for final testing before the proposed launch date.
+
+Sarah: That's excellent news. So we're still good for the September 15th launch?
+
+David: Yes, I believe we can commit to that date.
+
+Lisa: From the design side, we've finalized all the UI elements and marketing visuals. I'll send the final assets to Mike by the end of this week.
+
+Mike: Perfect. For marketing, I'm proposing we increase our digital ad spend by 20% for this launch compared to our last product. The previous campaign performed well, but I think we can reach a wider audience with a bit more investment.
+
+Alex: I agree with Mike. My sales team has been getting a lot of inquiries about when this product will be available. There's definitely strong market interest.
+
+Sarah: OK, so it sounds like we're all in agreement about the September 15th launch date and increasing the digital ad budget by 20%. Let's make those official decisions.
+
+Mike: Agreed.
+
+David: Works for me.
+
+Lisa: Yes, sounds good.
+
+Alex: Definitely.
+
+Sarah: Great. Now let's talk about specific action items. David, can you prepare a detailed launch readiness report by August 25th?
+
+David: Yes, I'll have that ready.
+
+Sarah: Mike, we need the final marketing plan with the budget breakdown. Can you have that by August 22nd?
+
+Mike: Sure thing, I'll prepare that.
+
+Lisa: What about the press release? Who's handling that?
+
+Sarah: Good point. We need someone to draft the press release for the launch. Any volunteers?
+
+Mike: I can work with Alex on an initial draft, but I won't have time to finalize it.
+
+Sarah: Let's leave that as an unassigned task for now. I'll try to find someone to take it on.
+
+Alex: I have a question about pricing. Are we still debating between the tiered pricing model and the flat subscription?
+
+Sarah: Yes, that's still an open question. We need more market research before making that decision.
+
+David: Also, we haven't decided on whether to include the beta features in the initial launch or save them for the first update.
+
+Sarah: Good point. Let's add that to our open issues list.
+
+Lisa: One more thing - what about the onboarding tutorial? Users will need guidance on the new interface.
+
+Sarah: That's a good point. David, can your team implement a basic tutorial before launch?
+
+David: We'll try, but I can't promise it for the initial release. It might have to come in the first update.
+
+Sarah: OK, let's mark that as an open question too.
+
+Mike: For the launch event, I was thinking we could do a live stream demo rather than an in-person event. It would save costs and potentially reach more people.
+
+Sarah: That's an interesting idea. Let's go with the live stream approach. It makes sense given our target audience is global.
+
+Alex: Agreed. A live stream would work better for our international customers.
+
+Sarah: OK, so another decision made - we'll do a live stream product demo for the launch.
+
+Lisa: Who will be presenting the demo?
+
+Sarah: I think David should lead the technical demonstration, and I can handle the introduction and overview. Alex, can you cover the customer benefits section?
+
+Alex: Yes, I'd be happy to.
+
+Sarah: Great. So David will prepare the technical demo, I'll handle the intro, and Alex will present the customer benefits. Let's aim to have a rehearsal on September 10th.
+
+David: Noted. I'll block that date.
+
+Sarah: Alright, I think we've covered everything for today. To summarize: we've confirmed the September 15th launch date, agreed to increase digital ad spend by 20%, and decided on a live stream launch event. We still need to resolve the pricing model question and decide about including beta features. Any final questions?
+
+Mike: None from me.
+
+David: All clear.
+
+Lisa: I'm good.
+
+Alex: Nothing else from me.
+
+Sarah: Great! Thanks everyone for your time. I'll send out meeting notes later today.

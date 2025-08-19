@@ -1,0 +1,35 @@
+# Node modules
+node_modules/
+
+# Python virtual environment
+venv/
+env/
+.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Generated datasets
+meeting_summarizer_dataset*.json
+training_data.json
+
+# Log files
+*.log
+.vercel
